@@ -3,6 +3,10 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  
+  /* Bvado Brand Colors */
+  --bvado-primary: #80b918;
+  --bvado-secondary: #adb5bd;
 }
 
 @theme inline {
@@ -10,6 +14,33 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  
+  /* Bvado Theme Colors */
+  --color-primary: var(--bvado-primary);
+  --color-secondary: var(--bvado-secondary);
+  
+  /* Extended color palette based on brand colors */
+  --color-primary-50: #f0f9e8;
+  --color-primary-100: #daf2c4;
+  --color-primary-200: #c0ea9c;
+  --color-primary-300: #a6e274;
+  --color-primary-400: #8dd84c;
+  --color-primary-500: #80b918;
+  --color-primary-600: #6a9a14;
+  --color-primary-700: #547b10;
+  --color-primary-800: #3e5c0c;
+  --color-primary-900: #283d08;
+  
+  --color-secondary-50: #f8f9fa;
+  --color-secondary-100: #e9ecef;
+  --color-secondary-200: #dee2e6;
+  --color-secondary-300: #ced4da;
+  --color-secondary-400: #adb5bd;
+  --color-secondary-500: #6c757d;
+  --color-secondary-600: #495057;
+  --color-secondary-700: #343a40;
+  --color-secondary-800: #212529;
+  --color-secondary-900: #0d1117;
 }
 
 @media (prefers-color-scheme: dark) {
